@@ -1,0 +1,63 @@
+.title{
+  color: crimson;
+  text-align: center;
+  border-style: double;
+  border-radius: 10px 20px;
+  border-color: rgb(238, 203, 2);
+}
+a{
+  text-decoration: none;
+  color: chartreuse;
+}
+#orderlist{
+  color: rgb(5, 243, 243);
+}
+#hacking h3{
+  color: crimson;
+}
+#hacking p{
+  color: aquamarine;
+  font-family:cursive;
+}
+#hacking img{
+   display: block;
+    margin: auto;
+}
+#pishing h3{
+  color: crimson;
+}
+#pishing p{
+  color: aquamarine;
+  font-family:cursive;
+}
+#pishing img{
+   display: block;
+    margin: auto;
+}
+#identity h3{
+  color: crimson;
+}
+#identity p{
+  color: aquamarine;
+  font-family:cursive;
+}
+#identity img{
+   display: block;
+    margin: auto;
+}
+#cyberbulling h3{
+  color: crimson;
+}
+#cyberbulling p{
+  color: aquamarine;
+  font-family:cursive;
+}
+#cyberbulling img{
+   display: block;
+    margin: auto;
+}
+body{
+  background-color: rgb(0, 0, 0);
+}
+
+
